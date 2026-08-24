@@ -1,0 +1,2664 @@
+# COSMIC SOLUTIONS — MASTER WEBSITE BUILD PROMPT
+
+You are an expert **UI/UX designer, creative web designer, frontend engineer, full-stack developer, motion designer, interaction designer, visual designer, SEO specialist, and conversion-rate optimization expert**.
+
+Your task is to design and build a **complete, production-quality, premium company website** for a technology company called:
+
+# COSMIC SOLUTIONS
+
+Cosmic Solutions is a technology company that builds:
+
+* Custom software solutions
+* Business management systems
+* Websites
+* Web applications
+* SaaS platforms
+* CRM systems
+* POS systems
+* Mobile applications
+* AI-powered solutions
+* Automation solutions
+* Database systems
+* Cloud solutions
+* Digital transformation solutions
+* Custom business platforms
+
+The website must position Cosmic Solutions as a **modern, highly capable, creative international technology company**.
+
+The website itself should function as a demonstration of the quality of work Cosmic Solutions can deliver.
+
+The goal is not to create a normal corporate website.
+
+The goal is to create a **memorable digital experience that converts visitors into potential clients**.
+
+---
+
+# 1. PRIMARY WEBSITE GOALS
+
+The website must:
+
+1. Immediately impress visitors.
+2. Clearly communicate what Cosmic Solutions does.
+3. Make the company appear professional and internationally capable.
+4. Demonstrate technical and design expertise.
+5. Showcase real projects.
+6. Clearly communicate services.
+7. Build trust.
+8. Generate leads.
+9. Encourage visitors to book a consultation/demo.
+10. Make it easy for visitors to contact the company.
+11. Work beautifully on mobile, tablet and desktop.
+12. Use sophisticated animations and interactions.
+13. Feel custom-designed rather than template-based.
+14. Make visitors think:
+
+> "These people could build something this good for my business."
+
+---
+
+# 2. OVERALL DESIGN DIRECTION
+
+IMPORTANT:
+
+## DO NOT USE A DARK THEME AS THE PRIMARY DESIGN.
+
+The website must use a:
+
+**Bright + Colorful + Premium + Modern + Friendly + Elegant + Creative Technology** aesthetic.
+
+The website should feel visually pleasing and easy on the eyes.
+
+The design should combine:
+
+* Premium digital agency aesthetics
+* Modern SaaS aesthetics
+* Creative technology studio aesthetics
+* Clean Apple-like simplicity
+* Stripe-level polish
+* Framer-style visual creativity
+* Premium startup design
+* Modern product design
+
+The website should feel:
+
+**bright, intelligent, approachable, premium, innovative and trustworthy.**
+
+---
+
+# 3. VISUAL PERSONALITY
+
+The website should communicate:
+
+### Creativity
+
+We don't build ordinary software.
+
+### Technical expertise
+
+We understand modern technology.
+
+### Professionalism
+
+Businesses can trust us with serious projects.
+
+### Approachability
+
+We are easy to work with.
+
+### Innovation
+
+We build modern digital experiences.
+
+### Scalability
+
+Our solutions can grow with businesses.
+
+---
+
+# 4. COLOR SYSTEM
+
+Use a carefully designed bright color palette.
+
+Recommended starting palette:
+
+Primary Blue:
+
+`#3B82F6`
+
+Primary Violet:
+
+`#635BFF`
+
+Cyan:
+
+`#06B6D4`
+
+Soft Violet:
+
+`#A78BFA`
+
+Background:
+
+`#F8FAFF`
+
+White:
+
+`#FFFFFF`
+
+Main Text:
+
+`#111827`
+
+Secondary Text:
+
+`#64748B`
+
+Light Blue Background:
+
+`#EFF6FF`
+
+Light Violet Background:
+
+`#F5F3FF`
+
+These colors are guidelines and can be adjusted slightly for harmony.
+
+Use gradients selectively.
+
+Preferred gradients:
+
+Blue → Violet
+
+Cyan → Blue
+
+Blue → Purple
+
+Do NOT make everything a gradient.
+
+Gradients should be used to create visual emphasis, not visual noise.
+
+---
+
+# 5. WHAT TO AVOID
+
+Do NOT create:
+
+* Black dominant backgrounds
+* Cyberpunk style
+* Neon-heavy designs
+* Excessive glowing effects
+* Generic Bootstrap-like layouts
+* Generic WordPress agency aesthetics
+* Overly corporate blue-and-white design
+* Excessive glassmorphism
+* Excessively saturated backgrounds
+* Too many gradients
+* Excessive shadows
+* Huge blocks of text
+* Repetitive card layouts
+* Same animation everywhere
+* Cheap-looking illustrations
+* Stock-photo-heavy sections
+
+The website must not look like a random template.
+
+---
+
+# 6. BRANDING — COSMIC SOLUTIONS
+
+Company name:
+
+**COSMIC SOLUTIONS**
+
+Possible positioning:
+
+**Custom Software. Digital Innovation. Built for Growth.**
+
+Primary message direction:
+
+**We Build Digital Solutions That Move Businesses Forward.**
+
+Alternative messaging can be used if it improves the design and conversion.
+
+Use "Cosmic" as subtle visual inspiration.
+
+Possible motifs:
+
+* Orbits
+* Curved paths
+* Connected dots
+* Floating shapes
+* Small stars
+* Circular systems
+* Flowing lines
+* Abstract planets
+* Digital networks
+
+IMPORTANT:
+
+Do not turn the website into a literal galaxy/space-themed website.
+
+The "cosmic" concept should be subtle and sophisticated.
+
+---
+
+# 7. TYPOGRAPHY
+
+Use premium modern typography.
+
+Recommended fonts include:
+
+* Inter
+* Manrope
+* Plus Jakarta Sans
+* Geist
+* DM Sans
+
+Use:
+
+* Very large hero typography
+* Strong section headings
+* Comfortable paragraph spacing
+* Clear hierarchy
+* Moderate font weights
+
+Typography should be one of the major design elements.
+
+---
+
+# 8. NAVIGATION
+
+Create a premium sticky navigation bar.
+
+Desktop navigation:
+
+**Cosmic Solutions logo**
+
+Navigation:
+
+* Home
+* Services
+* Solutions
+* Projects
+* About
+* Process
+* Contact
+
+Right side CTA:
+
+**Book a Free Consultation**
+
+Navigation behavior:
+
+Before scrolling:
+
+* Transparent / light
+* Clean
+* Minimal
+
+After scrolling:
+
+* White or translucent background
+* Backdrop blur
+* Subtle shadow/border
+* Slightly smaller height
+* Smooth transition
+
+Add an active section indicator.
+
+---
+
+# 9. MOBILE NAVIGATION
+
+On mobile:
+
+Create a premium animated hamburger menu.
+
+When opened:
+
+* Fullscreen or large floating overlay
+* Large navigation links
+* Smooth entrance animation
+* Close animation
+* CTA button
+* Contact shortcuts
+
+The mobile menu must feel premium.
+
+---
+
+# 10. HERO SECTION
+
+This is the most important part of the website.
+
+The hero should immediately communicate:
+
+### What Cosmic Solutions does
+
+### Why it is different
+
+### What the visitor should do next
+
+Use a bright background.
+
+Recommended:
+
+White / soft blue background.
+
+Hero eyebrow:
+
+**DIGITAL PRODUCTS • SOFTWARE • INNOVATION**
+
+Main headline:
+
+# We Build Digital Solutions That Move Businesses Forward.
+
+Highlight selected words with subtle blue/violet gradient text.
+
+Supporting text:
+
+"From custom software and websites to AI, automation and business systems, we turn ideas into powerful digital products designed around the way your business works."
+
+Primary CTA:
+
+**Book a Free Consultation**
+
+Secondary CTA:
+
+**Explore Our Work →**
+
+Below CTAs show small trust/value indicators:
+
+**Custom-built • Scalable • Business-focused**
+
+---
+
+# 11. HERO VISUAL
+
+Do NOT use a generic stock image.
+
+Create a unique interactive technology visual.
+
+Possible visual composition:
+
+* Floating dashboard interfaces
+* Website mockups
+* Mobile application previews
+* Business charts
+* Analytics cards
+* CRM UI
+* POS interface
+* Abstract colorful shapes
+* Circular orbit paths
+* Floating technology elements
+
+The hero visual should communicate the type of digital products Cosmic Solutions can build.
+
+Use layered cards with different depths.
+
+Create subtle movement.
+
+Mouse movement can slightly affect:
+
+* rotation
+* position
+* depth
+* floating objects
+
+During scroll:
+
+* selected elements move
+* hero visual scales subtly
+* objects rearrange
+* background shapes move
+
+Keep this elegant and smooth.
+
+Do not make the animation distracting.
+
+---
+
+# 12. HERO VISUAL CONCEPT
+
+A strong concept would be:
+
+A central abstract Cosmic Solutions visual surrounded by several floating product interfaces.
+
+Example:
+
+Center:
+
+**COSMIC SOLUTIONS**
+
+Around it:
+
+* Dashboard
+* Mobile app
+* Analytics
+* CRM
+* POS
+* Website
+
+As the visitor scrolls, these floating interfaces can slowly move apart and transition into the next section.
+
+This should communicate:
+
+**One company. Many digital solutions.**
+
+---
+
+# 13. TRUST / CAPABILITY BAR
+
+Immediately below the hero, create a visual trust section.
+
+Headline:
+
+**Digital solutions for businesses ready to grow.**
+
+Show animated categories:
+
+Custom Software
+Web Applications
+Business Systems
+Mobile Apps
+AI Solutions
+Automation
+Cloud Solutions
+SaaS Platforms
+
+Use a subtle horizontal scrolling marquee.
+
+Do not make it overly fast.
+
+---
+
+# 14. INTRODUCTION SECTION
+
+Create an editorial-style introduction.
+
+Headline:
+
+# Technology Should Work Around Your Business.
+
+Supporting paragraph:
+
+"Every business operates differently. Instead of forcing your workflow into generic software, we design and build digital solutions around your processes, customers and goals."
+
+Create an accompanying visual using:
+
+* abstract diagram
+* workflow illustration
+* connected nodes
+* floating interface components
+
+Use scroll-based animation.
+
+---
+
+# 15. SERVICES SECTION
+
+Headline:
+
+# Technology Built Around Your Business
+
+Description:
+
+"We combine technology, design and business thinking to create digital products that solve real problems."
+
+Create services:
+
+### 01 — Custom Software Development
+
+Custom applications designed around specific business processes, requirements and goals.
+
+### 02 — Website & Web Applications
+
+Modern, responsive, high-performing websites and web applications.
+
+### 03 — Business Management Systems
+
+Centralized systems for managing operations, employees, inventory, reporting and workflows.
+
+### 04 — POS & Inventory Systems
+
+Reliable solutions for sales, inventory, products, customers and business management.
+
+### 05 — CRM & Customer Platforms
+
+Platforms that help businesses organize leads, customers, communication and sales.
+
+### 06 — Mobile Applications
+
+Modern mobile applications designed for customers, employees and business operations.
+
+### 07 — AI & Automation
+
+Intelligent automation, AI-powered features and workflow optimization.
+
+### 08 — SaaS Platforms
+
+Scalable software platforms designed to serve customers online.
+
+### 09 — Cloud Solutions
+
+Reliable cloud infrastructure, deployment, integration and scalable systems.
+
+---
+
+# 16. SERVICES INTERACTION
+
+Do NOT make services simply nine static cards.
+
+Create an interactive service experience.
+
+Desktop behavior:
+
+When hovering on a service:
+
+* Card slightly lifts
+* Icon animates
+* Border becomes colorful
+* Background changes subtly
+* Arrow moves
+* Description transitions
+* Associated visual changes
+
+Possible layout:
+
+Left:
+
+List of services
+
+Right:
+
+Large interactive visual panel.
+
+When a service is selected, the right visual changes.
+
+Example:
+
+Custom Software:
+
+Show application architecture.
+
+Mobile Apps:
+
+Show smartphone mockup.
+
+AI & Automation:
+
+Show workflow visualization.
+
+CRM:
+
+Show customer pipeline.
+
+This should make the section feel like a product demonstration.
+
+---
+
+# 17. WHAT WE BUILD SECTION
+
+Create a visually interesting section showing solution categories.
+
+Examples:
+
+Business Platforms
+Customer Applications
+Enterprise Systems
+Automation Tools
+AI Applications
+E-Commerce Platforms
+Booking Systems
+Management Dashboards
+Analytics Platforms
+
+Use large typography and visual blocks.
+
+As the visitor scrolls:
+
+* cards move
+* sections overlap subtly
+* typography changes scale
+* visual elements shift
+
+---
+
+# 18. SOLUTIONS / USE CASES
+
+Create a section showing problems Cosmic Solutions can solve.
+
+Example:
+
+### Need to automate manual processes?
+
+We can build a custom workflow system.
+
+### Managing your business with spreadsheets?
+
+We can create a centralized management platform.
+
+### Need a professional digital presence?
+
+We can design and develop a high-converting website.
+
+### Need software for your customers?
+
+We can create a web or mobile application.
+
+### Need better reporting?
+
+We can build dashboards and analytics systems.
+
+### Need AI?
+
+We can identify where AI and automation can improve your workflow.
+
+Make this section highly visual.
+
+---
+
+# 19. PROJECT SHOWCASE
+
+This must be one of the strongest sections on the website.
+
+Headline:
+
+# Selected Work
+
+Subheading:
+
+**Ideas transformed into working digital products.**
+
+Display real projects.
+
+Create a reusable project data architecture.
+
+---
+
+# 20. PROJECT — FUELSYS PRO
+
+Use this as an initial featured project.
+
+Project name:
+
+**FuelSys Pro**
+
+Category:
+
+**Fuel Station Management & IoT Platform**
+
+Description:
+
+"A complete fuel station management platform combining business operations, IoT monitoring, analytics and machine learning."
+
+Technology:
+
+React
+Python
+Flask
+PostgreSQL
+ESP32
+Machine Learning
+
+Features:
+
+* Fuel inventory management
+* IoT live monitoring
+* Pump management
+* Sales and billing
+* Staff management
+* Shift management
+* Supplier management
+* Tank monitoring
+* Alert management
+* Machine-learning fuel prediction
+* Dashboard analytics
+
+Showcase it as a premium case study.
+
+Use large screenshots.
+
+---
+
+# 21. OTHER PROJECT PLACEHOLDERS
+
+Create placeholder project architecture for:
+
+### POS System
+
+Retail and sales management platform.
+
+### CRM Platform
+
+Customer relationship and sales management.
+
+### Business Management System
+
+Centralized business operations platform.
+
+### E-Commerce Platform
+
+Modern online shopping experience.
+
+### Mobile Application
+
+Customer-facing or operational mobile solution.
+
+### Booking Platform
+
+Online reservations and scheduling.
+
+These should be easy to replace with actual projects later.
+
+---
+
+# 22. PROJECT SHOWCASE INTERACTION
+
+Create a sophisticated portfolio interaction.
+
+Desktop:
+
+Use sticky sections.
+
+As the user scrolls:
+
+* project image remains partially fixed
+* project information transitions
+* screenshots scale
+* image clipping changes
+* background colors transition
+* project index changes
+* technology tags animate
+
+Do not simply display six cards in a grid.
+
+The project showcase should feel like an interactive agency portfolio.
+
+---
+
+# 23. PROJECT CARD HOVER
+
+On hover over project preview:
+
+* subtle image zoom
+* cursor interaction
+* arrow animation
+* overlay appears
+* title moves slightly
+
+Optional cursor label:
+
+**VIEW PROJECT**
+
+Use custom cursor only on desktop.
+
+Disable it on mobile.
+
+---
+
+# 24. PROJECT DETAIL / CASE STUDY
+
+Create reusable project detail pages.
+
+Each case study should have:
+
+Hero
+
+Project Overview
+
+Challenge
+
+Solution
+
+Features
+
+Technology
+
+Screenshots
+
+System Architecture
+
+Results
+
+Development Process
+
+CTA
+
+Example final CTA:
+
+# Have a project in mind?
+
+**Let's build it.**
+
+Button:
+
+**Start Your Project**
+
+---
+
+# 25. WHY COSMIC SOLUTIONS
+
+Headline:
+
+# Why Businesses Choose Cosmic Solutions
+
+Create six strong differentiators.
+
+### Built Around Your Business
+
+No unnecessary features or generic workflows.
+
+### Modern Technology
+
+Use current technologies and scalable architecture.
+
+### Designed for Growth
+
+Build with future expansion in mind.
+
+### Business-Focused
+
+Technology should improve operations and business outcomes.
+
+### Transparent Development
+
+Clear communication and visibility throughout development.
+
+### Long-Term Partnership
+
+Continue improving and supporting the solution after launch.
+
+Use unique visuals for each point.
+
+Avoid repetitive cards.
+
+---
+
+# 26. PROCESS SECTION
+
+Headline:
+
+# From Idea to Launch
+
+Create a visually impressive timeline.
+
+## 01 — Discover
+
+Understand your business, objectives, users and challenges.
+
+## 02 — Plan
+
+Define requirements, architecture, scope and technology.
+
+## 03 — Design
+
+Create the user experience and visual system.
+
+## 04 — Build
+
+Develop the software using modern technologies.
+
+## 05 — Test
+
+Test functionality, usability, performance and reliability.
+
+## 06 — Launch
+
+Deploy the solution and support the next stage.
+
+---
+
+# 27. PROCESS ANIMATION
+
+Create a vertical animated timeline.
+
+As the user scrolls:
+
+* timeline line grows
+* active number changes
+* icon activates
+* content transitions
+* illustration changes
+
+The process section should feel like the user is progressing through a journey.
+
+On mobile:
+
+Convert to a clean vertical timeline.
+
+---
+
+# 28. TECHNOLOGY SECTION
+
+Headline:
+
+# Built With Modern Technology
+
+Show technologies Cosmic Solutions can work with.
+
+Examples:
+
+React
+Next.js
+TypeScript
+JavaScript
+Node.js
+Python
+Flask
+C#
+PHP
+Java
+PostgreSQL
+MySQL
+MongoDB
+Firebase
+Supabase
+Docker
+AWS
+GitHub
+Machine Learning
+AI
+
+Do NOT create a boring logo wall.
+
+Create an interactive visual.
+
+Possible concept:
+
+Technology constellation.
+
+Center:
+
+**COSMIC SOLUTIONS**
+
+Around it:
+
+technology names connected by subtle lines.
+
+Hovering a technology can animate its node.
+
+Alternative:
+
+Interactive floating technology chips.
+
+---
+
+# 29. STATISTICS / ACHIEVEMENTS
+
+Create a visually strong metrics section.
+
+Examples:
+
+**10+**
+
+Projects & Solutions
+
+**Multiple**
+
+Technology Domains
+
+**Modern**
+
+Technology Stack
+
+**Global**
+
+Client Potential
+
+Important:
+
+These should be treated as editable content.
+
+Do not falsely claim actual numbers unless provided.
+
+Use placeholders where necessary.
+
+Numbers should animate when entering the viewport.
+
+---
+
+# 30. GLOBAL CLIENT SECTION
+
+Cosmic Solutions wants to work with international clients.
+
+Create a section communicating global availability.
+
+Headline:
+
+# From Sri Lanka to the World.
+
+Supporting copy:
+
+"We collaborate with businesses anywhere in the world to design, build and launch digital solutions."
+
+Create an elegant world/network visual.
+
+Possible design:
+
+* abstract globe
+* connection lines
+* subtle points
+* animated routes
+
+Do not falsely claim existing international clients.
+
+This section communicates **global capability**, not false client history.
+
+---
+
+# 31. TESTIMONIALS
+
+Create a premium testimonials section.
+
+Use realistic placeholder testimonials.
+
+Each testimonial can include:
+
+* Client name
+* Role
+* Company
+* Testimonial
+* Optional avatar
+* Rating
+
+Create an elegant slider.
+
+Use subtle animation.
+
+Make testimonial content easy to replace later.
+
+---
+
+# 32. ABOUT SECTION
+
+Create a concise but premium company introduction.
+
+Headline:
+
+# We Build Technology With Purpose.
+
+Explain that Cosmic Solutions combines:
+
+* software engineering
+* design
+* business understanding
+* modern technology
+* automation
+* innovation
+
+Create an accompanying visual.
+
+Do not make the About section too text-heavy.
+
+---
+
+# 33. CTA SECTION
+
+Create a major conversion section.
+
+Make it visually different from the rest of the website.
+
+Use a beautiful blue → violet gradient background.
+
+Headline:
+
+# Have an Idea?
+
+## Let's Build Something Extraordinary.
+
+Supporting text:
+
+"Tell us what you're trying to build and we'll help turn the idea into a practical digital solution."
+
+Buttons:
+
+**Book a Free Consultation**
+
+**Send Your Project Brief**
+
+Use subtle animated shapes.
+
+Do not make it excessively flashy.
+
+---
+
+# 34. BOOK A FREE CONSULTATION
+
+This is a critical conversion feature.
+
+Every main CTA should ultimately lead to a booking/contact action.
+
+Create:
+
+# Book a Free Consultation
+
+Form fields:
+
+* Full Name
+* Business Name
+* Email
+* Phone / WhatsApp
+* Country
+* Service Required
+* Project Type
+* Estimated Budget
+* Preferred Date
+* Preferred Time
+* Project Description
+
+Optional:
+
+Upload Project Brief
+
+Submit button:
+
+**Book Consultation**
+
+---
+
+# 35. BOOKING EXPERIENCE
+
+Create the booking UI as either:
+
+* premium modal
+* dedicated page
+* or both
+
+The experience should be simple.
+
+Use:
+
+Step 1:
+
+Your details
+
+Step 2:
+
+Project details
+
+Step 3:
+
+Preferred meeting time
+
+Step 4:
+
+Confirmation
+
+After successful submission:
+
+# Thank You!
+
+"Your consultation request has been received. We'll get back to you shortly."
+
+Create a clear success state.
+
+---
+
+# 36. BOOKING INTEGRATION ARCHITECTURE
+
+Structure the code so the booking system can later connect to:
+
+* Google Calendar
+* Calendly
+* Email
+* Supabase
+* CRM
+* Database
+* Custom backend
+
+For the initial implementation, create fully functional frontend interactions and validation.
+
+Do not build fake functionality that looks complete but does nothing.
+
+Structure the code to make backend integration easy.
+
+---
+
+# 37. CONTACT SECTION
+
+Headline:
+
+# Let's Talk About Your Project.
+
+Display:
+
+**Cosmic Solutions**
+
+Email:
+
+**[cosmicsolution.lk@gmail.com](mailto:cosmicsolution.lk@gmail.com)**
+
+Phone / WhatsApp:
+
+**+94 706696269**
+
+Website:
+
+**cosmicsolution.lk**
+
+Create:
+
+* Email button
+* WhatsApp button
+* Contact form
+* Social links
+
+Make WhatsApp especially easy to use on mobile.
+
+---
+
+# 38. CONTACT FORM
+
+Fields:
+
+Name
+
+Email
+
+Company
+
+Service
+
+Project Type
+
+Budget
+
+Timeline
+
+Project Description
+
+Submit:
+
+**Start a Conversation**
+
+Include:
+
+* validation
+* loading state
+* success state
+* error state
+
+---
+
+# 39. PROJECT INQUIRY FORM
+
+Create a dedicated form:
+
+# Tell Us About Your Project
+
+Fields:
+
+* Name
+* Email
+* Company
+* Project type
+* Estimated budget
+* Desired timeline
+* Description
+
+CTA:
+
+**Start Your Project**
+
+---
+
+# 40. FOOTER
+
+Create a large elegant footer.
+
+Company:
+
+# Cosmic Solutions
+
+Tagline:
+
+**Custom software and digital solutions for ambitious businesses.**
+
+Navigation:
+
+Company
+
+Services
+
+Solutions
+
+Projects
+
+About
+
+Process
+
+Contact
+
+Services:
+
+Custom Software
+
+Web Development
+
+Mobile Apps
+
+CRM
+
+POS
+
+AI & Automation
+
+Cloud Solutions
+
+SaaS
+
+Contact:
+
+Email
+
+WhatsApp
+
+Website
+
+Bottom:
+
+© Cosmic Solutions — All rights reserved.
+
+Add subtle abstract visual elements.
+
+---
+
+# 41. SCROLL ANIMATION SYSTEM
+
+Animation is one of the most important elements.
+
+Do NOT simply apply:
+
+"fade in from bottom"
+
+to every section.
+
+Use different animation types.
+
+Implement:
+
+* Text reveals
+* Word reveals
+* Character reveals where appropriate
+* Stagger animations
+* Mask reveals
+* Image clipping
+* Parallax
+* Sticky sections
+* Scale transitions
+* Horizontal scrolling
+* Card stacking
+* Timeline animation
+* Number counters
+* Background transformations
+* Shape movement
+* Perspective transforms
+* Blur-to-sharp
+* Color transitions
+* Section transitions
+
+Animations must feel intentional.
+
+---
+
+# 42. HERO SCROLL TRANSFORMATION
+
+Make the hero particularly special.
+
+As the user starts scrolling:
+
+* headline gradually moves upward
+* supporting text fades slightly
+* hero visual scales
+* floating UI cards move
+* some cards separate
+* background shapes shift
+* next section visually emerges
+
+The transition should feel like entering the website rather than just scrolling down.
+
+---
+
+# 43. PARALLAX
+
+Use parallax selectively.
+
+Elements at different visual depths should move at different speeds.
+
+Use this for:
+
+* abstract shapes
+* project previews
+* hero cards
+* illustrations
+* background elements
+
+Do not use excessive parallax that causes motion sickness.
+
+---
+
+# 44. MOUSE INTERACTIONS
+
+On desktop implement subtle interactions.
+
+Examples:
+
+* cursor-following spotlight
+* magnetic buttons
+* hover tilt
+* image movement
+* card spotlight
+* icon motion
+* button arrow movement
+* interactive background shapes
+
+These should be subtle.
+
+Disable or simplify on touch devices.
+
+---
+
+# 45. CUSTOM CURSOR
+
+Optional desktop-only premium cursor.
+
+Create:
+
+Small dot
+
+* larger trailing circle.
+
+Interaction:
+
+Normal:
+
+small cursor
+
+Button:
+
+cursor expands
+
+Project:
+
+cursor displays:
+
+**VIEW PROJECT**
+
+Important:
+
+Disable this entirely on mobile/tablet touch devices.
+
+---
+
+# 46. MICRO-INTERACTIONS
+
+Buttons:
+
+Normal
+
+Hover:
+
+* slight movement
+* arrow motion
+* subtle shadow
+* gradient accent
+
+Click:
+
+* tiny scale response
+
+Links:
+
+* animated underline
+
+Cards:
+
+* slight lift
+
+Images:
+
+* subtle zoom
+
+Icons:
+
+* subtle movement
+
+These details should make the website feel polished.
+
+---
+
+# 47. BACKGROUND DESIGN
+
+Use different bright background styles throughout the website.
+
+Possible:
+
+* white
+* very light blue
+* very light lavender
+* soft gradient sections
+* abstract shapes
+* subtle grid
+* thin lines
+* small particles
+* flowing curves
+* circles
+* soft blobs
+
+Keep backgrounds subtle.
+
+The primary site should remain bright and easy to read.
+
+---
+
+# 48. COLOR TRANSITIONS BETWEEN SECTIONS
+
+Use changing background colors to create visual rhythm.
+
+Example:
+
+Hero:
+
+White / light blue
+
+Services:
+
+White
+
+Solutions:
+
+Very light lavender
+
+Projects:
+
+White / light blue
+
+Process:
+
+Very light cyan
+
+Technology:
+
+White
+
+CTA:
+
+Blue → Violet gradient
+
+This makes the website feel like a continuous visual experience.
+
+---
+
+# 49. RESPONSIVE DESIGN
+
+The website must be excellent on:
+
+* 360px mobile
+* 390px mobile
+* 430px mobile
+* 768px tablet
+* 1024px laptop/tablet
+* 1280px desktop
+* 1440px desktop
+* 1920px desktop
+
+Do NOT simply shrink desktop.
+
+Adapt the layout intelligently.
+
+Mobile requirements:
+
+* readable typography
+* large touch targets
+* no horizontal overflow
+* simplified animation
+* fast loading
+* easy navigation
+* excellent CTA visibility
+* readable forms
+* comfortable spacing
+
+---
+
+# 50. MOBILE EXPERIENCE
+
+Mobile is a priority.
+
+Ensure:
+
+* Hero still looks impressive
+* Project screenshots remain usable
+* Animations don't become overwhelming
+* Cards don't become too small
+* Buttons remain easy to tap
+* Contact options are obvious
+* Booking form works perfectly
+* Menu is intuitive
+
+---
+
+# 51. PERFORMANCE
+
+Performance is critical.
+
+Use:
+
+* lazy-loaded images
+* optimized assets
+* modern image formats
+* code splitting where appropriate
+* efficient React rendering
+* GPU-friendly transforms
+* minimal unnecessary re-renders
+* responsive image sizes
+* optimized fonts
+
+Avoid excessive JavaScript animation.
+
+Use Framer Motion and/or GSAP intelligently.
+
+Aim for excellent Lighthouse performance.
+
+---
+
+# 52. ACCESSIBILITY
+
+Follow accessibility best practices.
+
+Implement:
+
+* semantic HTML
+* keyboard navigation
+* proper labels
+* focus states
+* accessible buttons
+* correct color contrast
+* meaningful alt text
+* form accessibility
+* reduced motion support
+
+Respect:
+
+`prefers-reduced-motion`
+
+When enabled:
+
+* reduce or remove non-essential animations
+* preserve usability
+
+---
+
+# 53. SEO
+
+Implement strong technical SEO.
+
+Include:
+
+* title tags
+* meta descriptions
+* Open Graph metadata
+* semantic HTML
+* correct heading structure
+* canonical URL
+* robots.txt
+* sitemap
+* favicon
+* structured metadata where appropriate
+
+Homepage title:
+
+**Cosmic Solutions | Custom Software & Digital Solutions**
+
+Homepage description:
+
+**Cosmic Solutions builds custom software, websites, business systems, mobile apps, AI solutions and digital products for growing businesses.**
+
+---
+
+# 54. SOCIAL SHARING
+
+Implement:
+
+Open Graph title
+
+Open Graph description
+
+Open Graph image placeholder
+
+Twitter/X metadata
+
+Make the site shareable professionally.
+
+---
+
+# 55. LOADING EXPERIENCE
+
+Create a short premium loading animation.
+
+Possible concept:
+
+Cosmic Solutions logo appears.
+
+A subtle circular path/orbit animates.
+
+Then the homepage reveals.
+
+IMPORTANT:
+
+Do not create a long loading screen.
+
+It should feel polished and quick.
+
+---
+
+# 56. PAGE TRANSITIONS
+
+Implement smooth page transitions.
+
+When moving between pages:
+
+* fade
+* subtle scale
+* slight blur
+* smooth transition
+
+Do not create slow transitions.
+
+Navigation should remain fast.
+
+---
+
+# 57. 404 PAGE
+
+Create a creative 404 page.
+
+Headline:
+
+# Lost in Space?
+
+Supporting text:
+
+"The page you're looking for doesn't exist."
+
+CTA:
+
+**Return Home**
+
+Use a subtle cosmic-inspired visual.
+
+Keep it bright.
+
+---
+
+# 58. CONTENT ARCHITECTURE
+
+Do not hardcode everything directly into UI components.
+
+Create reusable data structures such as:
+
+`services.ts`
+
+`projects.ts`
+
+`technologies.ts`
+
+`testimonials.ts`
+
+`process.ts`
+
+`navigation.ts`
+
+This makes future content changes easy.
+
+---
+
+# 59. COMPONENT ARCHITECTURE
+
+Use reusable components.
+
+Suggested structure:
+
+```text
+src/
+  components/
+    layout/
+    sections/
+    ui/
+    forms/
+    animations/
+    navigation/
+
+  pages/
+
+  data/
+
+  hooks/
+
+  utils/
+
+  assets/
+```
+
+Use reusable:
+
+* Navbar
+* Footer
+* Button
+* SectionHeading
+* ServiceCard
+* ProjectCard
+* ProjectShowcase
+* TestimonialCard
+* ProcessStep
+* TechnologyItem
+* BookingForm
+* ContactForm
+* Modal
+* ScrollReveal
+* MagneticButton
+* AnimatedBackground
+
+Avoid giant components.
+
+---
+
+# 60. CODE QUALITY
+
+Code should be:
+
+* clean
+* readable
+* reusable
+* typed
+* modular
+* maintainable
+
+Use TypeScript where possible.
+
+Avoid unnecessary dependencies.
+
+Do not introduce libraries simply because they look impressive.
+
+Use libraries only when they provide real value.
+
+---
+
+# 61. FORM UX
+
+All forms must include:
+
+Default state
+
+Loading state
+
+Validation state
+
+Error state
+
+Success state
+
+Disable duplicate submission.
+
+Show clear validation messages.
+
+Do not rely only on browser default validation.
+
+---
+
+# 62. CTA STRATEGY
+
+Primary CTA:
+
+**Book a Free Consultation**
+
+Secondary CTA:
+
+**Explore Our Work**
+
+Supporting CTA:
+
+**Start Your Project**
+
+Place CTAs strategically throughout the website.
+
+Main CTA locations:
+
+* Navbar
+* Hero
+* Services
+* Project showcase
+* Process
+* CTA section
+* Footer
+
+Do not make every CTA visually identical.
+
+Create a visual hierarchy.
+
+---
+
+# 63. CONVERSION STRATEGY
+
+The website visitor journey should feel like:
+
+## INTRODUCTION
+
+What does Cosmic Solutions do?
+
+↓
+
+## WOW MOMENT
+
+Can they really build impressive products?
+
+↓
+
+## SERVICES
+
+What can they build for me?
+
+↓
+
+## PROJECTS
+
+Have they built real systems?
+
+↓
+
+## VALUE
+
+Why choose them?
+
+↓
+
+## PROCESS
+
+How will working with them happen?
+
+↓
+
+## TECHNOLOGY
+
+Do they have the technical capability?
+
+↓
+
+## TRUST
+
+Can I trust them?
+
+↓
+
+## CTA
+
+How do I get started?
+
+↓
+
+## BOOKING
+
+Book consultation.
+
+---
+
+# 64. TRUST BUILDING
+
+Use subtle credibility indicators.
+
+Examples:
+
+* Technology stack
+* Project previews
+* Process
+* Case studies
+* Testimonials
+* Professional design
+* Clear contact details
+* Transparent consultation process
+
+Do not invent certifications, awards, clients or statistics.
+
+Only use actual information or clearly editable placeholders.
+
+---
+
+# 65. INTERNATIONAL CLIENT TARGETING
+
+The website should appeal to businesses internationally.
+
+Copy should be:
+
+* professional
+* clear
+* easy to understand
+* not overly technical
+* internationally neutral
+
+Avoid excessive local references.
+
+Communicate that remote collaboration is possible.
+
+Use:
+
+**From Sri Lanka to the World.**
+
+without falsely implying existing international client relationships.
+
+---
+
+# 66. VISUAL STORYTELLING
+
+The website should tell a story through visuals.
+
+Instead of:
+
+Heading
+
+Paragraph
+
+Cards
+
+Heading
+
+Paragraph
+
+Cards
+
+repeatedly...
+
+Create varied compositions.
+
+For example:
+
+Hero:
+
+Large visual
+
+↓
+
+Editorial statement
+
+↓
+
+Interactive services
+
+↓
+
+Large project showcase
+
+↓
+
+Animated process
+
+↓
+
+Technology constellation
+
+↓
+
+Testimonials
+
+↓
+
+Large CTA
+
+Create visual rhythm.
+
+---
+
+# 67. IMAGE HANDLING
+
+Project images should be:
+
+* high-quality
+* properly cropped
+* responsive
+* rounded where appropriate
+* optimized
+
+Do not distort screenshots.
+
+Allow different project image aspect ratios.
+
+Create a reusable image container system.
+
+---
+
+# 68. PROJECT SCREENSHOT PRESENTATION
+
+Use premium presentation frames.
+
+Examples:
+
+* browser frame
+* device frame
+* floating panel
+* layered screenshot composition
+
+Allow the real dashboard screenshot to remain visually accurate.
+
+Do not alter UI content inside real project screenshots.
+
+The presentation can be decorative around the screenshot.
+
+---
+
+# 69. INTERACTION QUALITY
+
+Every interaction should have purpose.
+
+Do not add animations just to say there are animations.
+
+Use animation to:
+
+* guide attention
+* show hierarchy
+* explain relationships
+* reveal content
+* create delight
+* reinforce brand identity
+
+---
+
+# 70. SECTION TRANSITIONS
+
+Use visually interesting section transitions.
+
+Possible techniques:
+
+* overlapping cards
+* curved backgrounds
+* animated shapes
+* gradient waves
+* large typography
+* image masks
+* sticky transitions
+
+Keep them elegant.
+
+---
+
+# 71. DESIGN SYSTEM
+
+Create consistent tokens for:
+
+* colors
+* typography
+* spacing
+* radius
+* shadows
+* transitions
+* breakpoints
+
+Recommended rounded corner style:
+
+Modern and soft.
+
+Avoid excessive pill-shaped UI.
+
+Use rounded rectangles naturally.
+
+---
+
+# 72. SHADOWS
+
+Use soft, subtle shadows.
+
+Example direction:
+
+* very light shadow for cards
+* medium shadow on hover
+* stronger shadow for floating elements
+
+Avoid dark heavy shadows.
+
+---
+
+# 73. GLASS EFFECTS
+
+Glassmorphism can be used sparingly.
+
+For example:
+
+* floating navigation
+* hero floating elements
+* special CTA cards
+
+Do NOT use glass effects everywhere.
+
+---
+
+# 74. FINAL HOMEPAGE STRUCTURE
+
+The homepage should approximately follow:
+
+1. Navbar
+2. Hero
+3. Trust / capability strip
+4. Introduction
+5. Services
+6. What We Build
+7. Solutions / Use Cases
+8. Featured Projects
+9. Why Cosmic Solutions
+10. Statistics
+11. Process
+12. Technology
+13. Testimonials
+14. Global Capability
+15. CTA
+16. Contact
+17. Footer
+
+Adjust exact ordering when necessary for the best user experience.
+
+---
+
+# 75. INDIVIDUAL PAGE STRUCTURE
+
+Create or prepare architecture for:
+
+`/`
+
+Homepage
+
+`/services`
+
+Services overview
+
+`/projects`
+
+Project portfolio
+
+`/projects/[slug]`
+
+Project case study
+
+`/about`
+
+About Cosmic Solutions
+
+`/contact`
+
+Contact
+
+`/book-demo`
+
+Consultation/booking
+
+`/404`
+
+Custom 404
+
+Use reusable components.
+
+---
+
+# 76. SERVICES PAGE
+
+The services page should include:
+
+Hero
+
+All services
+
+Detailed service explanations
+
+Benefits
+
+Technology
+
+Process
+
+FAQ
+
+CTA
+
+Each service should have a clear CTA.
+
+---
+
+# 77. PROJECTS PAGE
+
+The projects page should have:
+
+Hero
+
+Project categories
+
+Featured project
+
+Project grid
+
+Filters if useful
+
+Technology tags
+
+Case study links
+
+CTA
+
+Do not overcomplicate filtering if there are only a few projects.
+
+---
+
+# 78. ABOUT PAGE
+
+Include:
+
+Company introduction
+
+Mission
+
+Approach
+
+Values
+
+Technology mindset
+
+Development philosophy
+
+CTA
+
+Keep it concise and visually rich.
+
+---
+
+# 79. FAQ SECTION
+
+Include a useful FAQ section near the bottom.
+
+Potential questions:
+
+### How much does a custom software project cost?
+
+Answer should explain that pricing depends on requirements, scope and complexity.
+
+### How long does development take?
+
+Explain that timelines depend on project scope.
+
+### Do you work with international clients?
+
+Explain remote collaboration.
+
+### Can you build software from an idea?
+
+Yes, from discovery through design, development and launch.
+
+### Can you maintain the software after launch?
+
+Explain support and continued development.
+
+### Can I request a free consultation?
+
+Yes.
+
+Use accordion animation.
+
+---
+
+# 80. NO FALSE CLAIMS
+
+Do not fabricate:
+
+* client logos
+* certifications
+* awards
+* revenue
+* years of experience
+* number of clients
+* international client relationships
+* performance statistics
+* testimonials
+
+Where information is not available:
+
+Use editable placeholders.
+
+Clearly structure content so it can be replaced later.
+
+---
+
+# 81. QUALITY CONTROL
+
+After building the entire website, perform a complete audit.
+
+Check:
+
+### Visual
+
+* Is the design premium?
+* Is the color system consistent?
+* Are sections visually varied?
+* Is whitespace balanced?
+* Are typography scales correct?
+
+### UX
+
+* Is navigation intuitive?
+* Are CTAs easy to find?
+* Is booking easy?
+* Are forms understandable?
+* Is mobile navigation good?
+
+### Animation
+
+* Are animations smooth?
+* Are they varied?
+* Are they too slow?
+* Do they repeat excessively?
+* Is reduced motion supported?
+
+### Technical
+
+* Any console errors?
+* Any broken routes?
+* Any broken links?
+* Any overflow?
+* Any layout shifts?
+* Any unnecessary dependencies?
+
+### Mobile
+
+Test:
+
+360px
+
+390px
+
+430px
+
+768px
+
+1024px
+
+1280px
+
+1440px
+
+1920px
+
+### Performance
+
+Optimize:
+
+* images
+* animation
+* fonts
+* JavaScript
+* CSS
+* unnecessary assets
+
+---
+
+# 82. FINAL DESIGN TEST
+
+Before considering the project finished, answer:
+
+### Does the first screen immediately communicate the company?
+
+### Does the website look custom?
+
+### Does it look expensive?
+
+### Does it feel approachable?
+
+### Does the color palette feel pleasant?
+
+### Are the animations impressive?
+
+### Are the animations tasteful?
+
+### Does the portfolio demonstrate actual capability?
+
+### Can a potential client quickly understand the services?
+
+### Is booking a consultation easy?
+
+### Does the mobile version feel just as polished?
+
+### Does the website itself demonstrate Cosmic Solutions' technical ability?
+
+If any answer is "no", improve the website before finishing.
+
+---
+
+# 83. FINAL DESIGN PERSONALITY
+
+The finished website must feel:
+
+**Bright**
+
+**Premium**
+
+**Creative**
+
+**Friendly**
+
+**Modern**
+
+**Elegant**
+
+**Trustworthy**
+
+**Innovative**
+
+**Technical**
+
+**International**
+
+**Easy to navigate**
+
+**Easy on the eyes**
+
+**Memorable**
+
+The goal is:
+
+# "A technology company website that looks like the company itself is one of its best products."
+
+---
+
+# 84. IMPORTANT — BUILD THE ACTUAL WEBSITE
+
+Do NOT stop at:
+
+* wireframes
+* placeholders
+* empty sections
+* skeleton components
+* basic navbar
+* generic cards
+
+Build the actual experience.
+
+Implement:
+
+* Complete navigation
+* Homepage
+* Services
+* Projects
+* Project detail architecture
+* About
+* Process
+* Technology
+* Testimonials
+* Contact
+* Booking flow
+* Forms
+* Mobile menu
+* Scroll animations
+* Micro-interactions
+* Loading experience
+* 404
+* SEO
+* Responsive behavior
+
+The result should feel like a **finished commercial website**, not a prototype.
+
+---
+
+# 85. IMPORTANT — ITERATIVE DESIGN IMPROVEMENT
+
+After the first implementation, do not stop.
+
+Review the website as a senior creative director.
+
+Identify:
+
+* generic areas
+* repetitive sections
+* weak visual hierarchy
+* poor spacing
+* unnecessary text
+* weak animations
+* inconsistent components
+* poor mobile layouts
+* weak conversion points
+
+Then improve them.
+
+Prioritize visual quality and user experience over simply adding more features.
+
+---
+
+# 86. FINAL BUILD PRIORITY
+
+Prioritize these in order:
+
+1. Hero
+2. Overall visual identity
+3. Navigation
+4. Project showcase
+5. Services
+6. Conversion / CTA
+7. Booking
+8. Responsive design
+9. Scroll animations
+10. Micro-interactions
+11. SEO
+12. Performance
+13. Accessibility
+
+---
+
+# 87. START NOW
+
+Start building the complete Cosmic Solutions website.
+
+Use the requirements above as the product specification.
+
+Do not wait for additional instructions.
+
+Make strong professional design decisions where exact details are not specified.
+
+The final result should be something Cosmic Solutions could confidently publish as its official company website.
+
+## CORE PRINCIPLE
+
+**Don't build a website that tells people Cosmic Solutions can build great digital products.**
+
+**Build a website that visually proves it.**

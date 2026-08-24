@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Cosmic Solutions"
+description = "A premium, bright technology company website for Cosmic Solutions, showcasing custom software, digital products, services, selected work, and consultation booking for ambitious businesses."
+version = "1.0.0"
+id = "artifacts/cosmic-solutions"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22710
+
+[services.development]
+run = "pnpm --filter @workspace/cosmic-solutions run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cosmic-solutions", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/cosmic-solutions/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22710"
+BASE_PATH = "/"
